@@ -4,4 +4,6 @@
   <li><a href="https://github.com/YuJeong-Yun/BuCanCe/wiki/7_1-%EA%B8%88">7/1 금</a></li>
   <li><a href="https://github.com/YuJeong-Yun/BuCanCe/wiki/7_4-%EC%9B%94">7/4 월</a></li>
   <li><a href="https://github.com/YuJeong-Yun/BuCanCe/wiki/7-8-%EA%B8%88">7/8 금</a></li>
+  <li><a href="https://github.com/YuJeong-Yun/BuCanCe/wiki/7_11-%EC%9B%94">7/11 월</a></li>
+  <li><a href="#">7/15 금</a></li>
 </ul>
